@@ -1,5 +1,5 @@
 #  Hi,I'm Poojitha Galam
-## 👩‍💻 About Me<br><br>- 🎓 B.Tech Student @ SASTRA Deemed University (2027)<br>- 💻 Passionate about Software Development, AI/ML, and Data Analytics<br>- 🚀 Interested in Backend Development and real-world problem solving
+# 👩‍💻 About Me<br><br>- 🎓 B.Tech Student @ SASTRA Deemed University (2027)<br>- 💻 Passionate about Software Development, AI/ML, and Data Analytics<br>- 🚀 Interested in Backend Development and real-world problem solving
 
 
 # 💻 Tech Stack:
